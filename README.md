@@ -66,3 +66,4 @@ Yes. Assign a mod wheel or expression pedal to the vowel slider and morph betwee
 Audio Imperia Areia is a product of Audio Imperia. Kontakt Player is a trademark of Native Instruments. All other trademarks belong to their respective owners.
 
 <!-- m:9711150942 -->
+
